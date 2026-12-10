@@ -10,8 +10,8 @@
 # https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
 # https://hosts-file.net/ad_servers.txt
 #
-127.0.0.1 localhost #IPv4 localhost
-::1 localhost #IPv6 localhost
+# 127.0.0.1 localhost #IPv4 localhost
+# ::1 localhost #IPv6 localhost
 
 # Whitelist these when having trouble seeing some sites
 127.0.0.1 runative.com
@@ -303,7 +303,7 @@
 127.0.0.1 seelenkatze.de
 127.0.0.1 shoebootshopping.club
 127.0.0.1 shoes.drmartens-sales.com
-127.0.0.1 shop.drmartens-eu.com/en
+127.0.0.1 shop.drmartens-eu.com
 127.0.0.1 shop.drmartens-life.com
 127.0.0.1 steinhaustheater.de
 127.0.0.1 stoffundschnitt.com
@@ -475,7 +475,7 @@
 127.0.0.1	aafortuna.de # Damenmode # 04.04.2018
 127.0.0.1	aalenerstrahlerei.de # Spielzeug und Schulbedarf # 07.09.2018
 127.0.0.1	abaloriopandora.com # Pandora-Schmuck # Stand: 03.08.2017
-127.0.0.1	abc-immo-hh.de| Schuhe # Stand: 01.11.2018
+127.0.0.1	abc-immo-hh.de # Schuhe # Stand: 01.11.2018
 127.0.0.1	abendkontakte.de # Reebok-Schuhe # Stand: 05.04.2017
 127.0.0.1	absolutdog.de # Asics Sportschuhe # 15.05.2018
 127.0.0.1	a-chi.de # Mode # 19.03.2018
@@ -545,7 +545,7 @@
 127.0.0.1	anadolulular.de # Bekleidung # Stand: 11.04.2019
 127.0.0.1	anaturalaffinity.com # Schuhe # 12.04.2019
 127.0.0.1	anbart.de # Diverse Produkte # 15.03.2019
-127.0.0.1	andreas-landvogt.de| Bekleidung # Stand: 04.11.2018
+127.0.0.1	andreas-landvogt.de # Bekleidung # Stand: 04.11.2018
 127.0.0.1	angeldustindexentertainment.de # Bekleidung und Brillen # 04.10.2017
 127.0.0.1	angelteich-deutschland.de # Oberbekleidung für Damen und Herren # Stand: 20.02.2017
 127.0.0.1	angybibi.de # Sportbekleidung Herren # Stand: 19.01.2017
@@ -565,7 +565,7 @@
 127.0.0.1	anwaelte-whb.de # Air Jordan-Schuhe # Stand: 05.04.2017
 127.0.0.1	anwaltskanzleipotsdam.de # Mode und Schuhe # Stand: 30.06.2017
 127.0.0.1	apartments-starnberg.de # diverse Artikel # 12.04.2019
-127.0.0.1	apoflash.de| Schuhe und Bekleidung # 21.08.2019
+127.0.0.1	apoflash.de # Schuhe und Bekleidung # 21.08.2019
 127.0.0.1	apotheke-am-evk-hamm.de  # Mode # 02.11.2018
 127.0.0.1	apotheke-brk.de # Mode # 31.05.2018
 127.0.0.1	apotheke-mosbach.de # Sportschuhe # 20.10.2017
@@ -628,7 +628,7 @@
 127.0.0.1	beherzt-leben.de  # Stand: 02.11.2018
 127.0.0.1	bei-euch.de # Bekleidung # Stand: 11.04.2019
 127.0.0.1	beliebtschuh.com # Schuhe # 03.06.2019
-127.0.0.1	belik-haus.de| Mode # Stand: 04.03.2019
+127.0.0.1	belik-haus.de # Mode # Stand: 04.03.2019
 127.0.0.1	benchberlin.de # Bench-Mode # 26.11.2018
 127.0.0.1	berends-gesundheitsberatung.de # Diverse Artikel # 28.08.2018
 127.0.0.1	berlinbesonders.de # Schuhe # 15.03.2019
@@ -724,7 +724,7 @@
 127.0.0.1	binger-teestube.de # Brillen # 26.08.2019
 127.0.0.1	c-top-venus.com # Sportbekleidung # 21.08.2019
 127.0.0.1	cadzirkel.de # Mode # 13.06.2018
-127.0.0.1	cafe-am-markt-weilheim.de| Diverse Produkte # 31.05.2019
+127.0.0.1	cafe-am-markt-weilheim.de # Diverse Produkte # 31.05.2019
 127.0.0.1	cafecupcakepop.de # Schuhe # 30.10.2017
 127.0.0.1	cafeuntreu.de # Schuhe # 13.06.2018
 127.0.0.1	caffetrifftespresso-kaffeeshop-biscotti.de # Bekleidung| Stand: 03.08.2017
@@ -750,7 +750,7 @@
 127.0.0.1	cdu-schwarzenacker.de # Schuhe # Stand: 09.08.2017
 127.0.0.1	celebitas.com # Schuhe # 03.06.2019
 127.0.0.1	cerne-debelak.de # Damenmode # 22.02.2019
-127.0.0.1	chairfive.de| Bekleidung # Stand: 11.11.2018
+127.0.0.1	chairfive.de # Bekleidung # Stand: 11.11.2018
 127.0.0.1	chalupas.de # Hugo Boss Bekleidung # 01.02.2018
 127.0.0.1	chihuahuas-franken.de # Schuhe # Stand: 17.03.2017
 127.0.0.1	chinamassagesofa.de # Puma Schuhe # 28.08.2018
@@ -795,7 +795,7 @@
 127.0.0.1	coworking-englischergarten.de # Mode # 22.02.2019
 127.0.0.1	craniopraxisleopold.de # Diverses # 03.04.2018
 127.0.0.1	crazymailtausch.de # Herren-Bekleidung # Stand: 02.05.2017
-127.0.0.1	createam-gestaltet.de| Haushaltswaren # Stand: 02.11.2018
+127.0.0.1	createam-gestaltet.de # Haushaltswaren # Stand: 02.11.2018
 127.0.0.1	creative2code.de # Diverse Produkte # Stand: 03.04.2018
 127.0.0.1	crowneplazageneva.ch # MBT-Schuhe # Stand: 29.05.2017
 127.0.0.1	cruelgamerofdarkness.de # Herrenschuhe, Damenschuhe, Schmuck # 25.10.2018
@@ -839,7 +839,7 @@
 127.0.0.1	derkleinepalmengarten.de # Bekleidung & Schuhe # 22.08.2018
 127.0.0.1	descad.de # Puma-Schuhe # Stand: 23.06.2017
 127.0.0.1	designermode-fuerth.de # Damen- und Herrenmode # 31.05.2018
-127.0.0.1	designschau2013.de| Damen- und Herrenmode # 24.02.2019
+127.0.0.1	designschau2013.de # Damen- und Herrenmode # 24.02.2019
 127.0.0.1	des-information.de # Bekleidung # Stand: 11.11.2018
 127.0.0.1	desper.de # Taschen und Brillen # Stand: 03.04.2018
 127.0.0.1	destynation.de # Levis-Mode # Stand: 21.04.2017
@@ -882,7 +882,7 @@
 127.0.0.1	disantamo.de # Herrenbekleidung, Damenbekleidung, Schuhe # Stand: 03.04.2018
 127.0.0.1	discipio-kolleg.de # Schuhe # Stand: 15.05.2017
 127.0.0.1	discount-zigaretten24.com # Zigaretten # 12.02.2019
-127.0.0.1	diumzuge.de| Bekleidung # 01.11.2018
+127.0.0.1	diumzuge.de # Bekleidung # 01.11.2018
 127.0.0.1	diveacademy-blueworld.de # Bekleidung # 08.03.2019
 127.0.0.1	dives-gmbh.de # Bekleidung # 30.10.2017
 127.0.0.1	djd-ceptor.de # Schmuck und Accessoires # Stand: 08.05.2017
@@ -894,12 +894,12 @@
 127.0.0.1	dobogit.de # Versace Mode # 31.05.2018
 127.0.0.1	doc-kyrys.de # Make-up # 02.01.2019
 127.0.0.1	docmeetsmusic.de # Mode für Damen und Herren # Stand: 07.02.2018
-127.0.0.1	dogscooter-Saarland.de |
+127.0.0.1	dogscooter-Saarland.de #
 127.0.0.1	dohrer-clubhaus.de # Schuhe # Stand: 10.03.2017
 127.0.0.1	doitorganic.de # Bekleidung # 19.03.2018
 127.0.0.1	dorf-hohenstein.de # Schuhe # Stand: 05.06.2017
 127.0.0.1	dorfschaenke-saffig.de # Schuhe # Stand: 30.06.2017
-127.0.0.1	dorow-massivhaus.de| Bekleidung # 01.11.2018
+127.0.0.1	dorow-massivhaus.de # Bekleidung # 01.11.2018
 127.0.0.1	dortmund-finanzberatung.de # Diverse Produkte # 03.09.2019
 127.0.0.1	dostojewskis-erben.de # Schuhe # 12.04.2019
 127.0.0.1	dotpap.de # Schuhe # Stand: 27.02.2017
@@ -1186,7 +1186,7 @@
 127.0.0.1	greensulting.de # Taschen und Schmuck # Stand: 23.02.2017
 127.0.0.1	green-octopus-productions.de # Markenschuhe # 28.11.2017
 127.0.0.1	grosseapotheke.de # Bekleidung, Schuhe, Rücksäcke, Taschen, Schlafsäcke # Stand: 27.02.2017
-127.0.0.1	grossekettler-internist.de| Sportbekleidung # 01.11.2018
+127.0.0.1	grossekettler-internist.de # Sportbekleidung # 01.11.2018
 127.0.0.1	grupaforte.eu # Puma-Schuhe # Stand: 23.06.2017
 127.0.0.1	gruppes-sozialzentrum.de # Schuhe # Stand: 19.05.2017
 127.0.0.1	gs-bs.de # Spyder Bekleidung # 13.10.2017
@@ -1223,9 +1223,9 @@
 127.0.0.1	hamoyaonline.com # Diverse Produkte # 31.05.2019
 127.0.0.1	hanel-und-bartsch.de # Damenmode # 02.01.2019
 127.0.0.1	hannah-hellmund.de # Bekleidung und Schuhe # 15.03.2019
-127.0.0.1	haushaltsgekko.de| Haushaltsartikel # 21.02.2019
+127.0.0.1	haushaltsgekko.de # Haushaltsartikel # 21.02.2019
 127.0.0.1	haushueter-service-berlin.de # Taschen und Bekleidung # 31.05.2019
-127.0.0.1	hausimbau.de| Schuhe # Stand: 04.11.2018
+127.0.0.1	hausimbau.de # Schuhe # Stand: 04.11.2018
 127.0.0.1	haustechnik-fuhrmann.de # Sportschuhe # 02.01.2019
 127.0.0.1	happykids-stuttgart.de # Bekleidung # Stand: 02.05.2017
 127.0.0.1	happyteamradio.de # Brillen # Stand: 03.08.2017
@@ -1258,7 +1258,7 @@
 127.0.0.1	Helmehjc.de # HJC Helme # 13.10.2017
 127.0.0.1	helmut-steininger.de # Bekleidung und Accessoires # Stand: 10.07.2017
 127.0.0.1	helvetia-streaming.ch # Schuhe und Taschen # Stand: 02.05.2017
-127.0.0.1	hemingway-schweinfurt.de| Sportschuhe # Stand: 19.02.2018
+127.0.0.1	hemingway-schweinfurt.de # Sportschuhe # Stand: 19.02.2018
 127.0.0.1	hendrik-lalk.de # Bekleidung und Schuhe # Stand: 04.05.2017
 127.0.0.1	henryanimals.de # Schuhe # Stand: 24.05.2017
 127.0.0.1	henseler-pav.de # Brillen # Stand: 02.11.2018
@@ -1360,9 +1360,9 @@
 127.0.0.1	impuls-dransfeld.de # Puma-Schuhe # Stand: 23.06.2017
 127.0.0.1	imzauberstuebchen.de # Bekleidung # 13.10.2017
 127.0.0.1	inas-gluecksmomente.de # Brillen / Sonnenbrillen # 28.08.2018
-127.0.0.1	inaschmidt.de| Bekleidung # 16.03.2019
+127.0.0.1	inaschmidt.de # Bekleidung # 16.03.2019
 127.0.0.1	indiaca-wm2013.de # Herren-Mode # Stand: 02.05.2017
-127.0.0.1	inetsiteworld.de |Schuhe # 21.08.2019
+127.0.0.1	inetsiteworld.de #Schuhe # 21.08.2019
 127.0.0.1	info-zum-manipulator.de # Tommy Hilfiger Mode # Stand: 25.08.2017
 127.0.0.1	infomemmingen.de # Bade-Mode # Stand: 05.06.2017
 127.0.0.1	innenleben-oberstdorf.de # Damen- und Herrenmode # 19.03.2018
@@ -1370,9 +1370,9 @@
 127.0.0.1	international-yachts.de # Schuhe # Stand: 18.04.2017
 127.0.0.1	internetcafe-teneriffa.de # Schuhe # 25.10.2018
 127.0.0.1	io-raumfarbelicht.de # Schuhe # 02.01.2019
-127.0.0.1	ipairs.de| Schuhe # 24.02.2019
+127.0.0.1	ipairs.de # Schuhe # 24.02.2019
 127.0.0.1	ipsc-kassel.de # Damenbekleidung # 28.08.2018
-127.0.0.1	ispot-media.de| Bekleidung für Damen und Herren # Stand: 07.02.2018
+127.0.0.1	ispot-media.de # Bekleidung für Damen und Herren # Stand: 07.02.2018
 127.0.0.1	irene-holzfurtner.de # Schuhe und andere Produkte # 23.08.2019
 127.0.0.1	irishrock-bielefeld.de # Schuhe # Stand: 03.08.2017
 127.0.0.1	ironmanregensburg.de # Schuhe # Stand: 01.07.2019
@@ -1708,7 +1708,7 @@
 127.0.0.1	mittelalternativ.de # Designer-Mode # Stand: 03.08.2017
 127.0.0.1	miwacom.de # Schuhe # Stand: 27.02.2017
 127.0.0.1	mkdealshop.com # Michael Kors Kollektion # Stand: 31.03.2017
-127.0.0.1	mkleider.de| Bekleidung # Stand: 04.03.2019
+127.0.0.1	mkleider.de # Bekleidung # Stand: 04.03.2019
 127.0.0.1	mkshopa.com # Michael Kors Kollektion # Stand: 31.03.2017
 127.0.0.1	mkshoppinglive.com # Michael Kors Kollektion # Stand: 31.03.2017
 127.0.0.1	mkshopu.com # Michael Kors Kollektion # Stand: 31.03.2017
@@ -1767,7 +1767,7 @@
 127.0.0.1	maierdruck-muenchen.de # Oakley Brillen # 26.08.2019
 127.0.0.1	maser-schanzenbaecher.de # Bekleidung und Schuhe # 26.08.2019
 127.0.0.1	nachfolgeblog.de # UGG-Schuhe # Stand: 27.02.2017
-127.0.0.1	nacht-kind.de| Puma Schuhe # 06.10.2017
+127.0.0.1	nacht-kind.de # Puma Schuhe # 06.10.2017
 127.0.0.1	nagelstudioangelika.at # Bekleidung # Stand: 23.06.2017
 127.0.0.1	nagelstudio-vernissage.de # Schuhe # 13.10.2017
 127.0.0.1	najahshop.top # Diverse Produkte # Stand: 03.04.2018
@@ -1828,7 +1828,7 @@
 127.0.0.1	ohlala-moden.de # Bekleidung # Stand: 01.12.2017
 127.0.0.1	ohorn-steina.de # Bekleidung # 28.08.2018
 127.0.0.1	ohrenfreundt.de # Schuhe # Stand: 17.03.2017
-127.0.0.1	olathestore.xyz| Motorradzubehör # Stand: 14.03.2019
+127.0.0.1	olathestore.xyz # Motorradzubehör # Stand: 14.03.2019
 127.0.0.1	onedayineurope.de # Schuhe # Stand: 24.05.2017
 127.0.0.1	onefashionde.com # Bekleidung # Stand: 19.12.2017
 127.0.0.1	onimshop.top # Diverse Produkte # 15.05.2018
@@ -1850,7 +1850,7 @@
 127.0.0.1	outlethugo.de # Hugo Boss Mode # 25.10.2018
 127.0.0.1	outlettruereligionjeans.de # True Religion Jeans # Stand: 17.07.2017
 127.0.0.1	ovvsport.com # Bekleidung # Stand: 04.11.2018
-127.0.0.1	oz-bruehl.de| Schuhe # 25.10.2018
+127.0.0.1	oz-bruehl.de # Schuhe # 25.10.2018
 127.0.0.1	ozeanrudern.de # Diesel-Mode # Stand: 03.04.2018
 127.0.0.1	officialwheeper.de # Bekleidung # 26.08.2019
 127.0.0.1	pageconstructors.de # Frauen-Mode # Stand: 04.05.2017
@@ -1941,7 +1941,7 @@
 127.0.0.1	promo51.com # Pandora-Schmuck # Stand: 17.07.2017
 127.0.0.1	prompts.at # Mode |19.03.2018
 127.0.0.1	prosixpack.de # Schuhe # Stand: 02.05.2017
-127.0.0.1	pro-feuerwehr.de| Schuhe und Bekleidung| Stand: 01.11.2018
+127.0.0.1	pro-feuerwehr.de # Schuhe und Bekleidung| Stand: 01.11.2018
 127.0.0.1	pseashop.top # Versandhaus-Artikel # Stand: 01.12.2017
 127.0.0.1	psjd.de # Mode |15.10.2018
 127.0.0.1	psv-mallmersdorf.de # Sonnenbrillen # Stand: 05.04.2017
@@ -1963,7 +1963,7 @@
 127.0.0.1	poponuss.de # diverse Artikel # 26.08.2019
 127.0.0.1	quartiermanagement-huchting.de # Bekleidung # Stand: 08.05.2017
 127.0.0.1	quatschneedles.de # Schuhe # 30.10.2017
-127.0.0.1	qymoo.de| Markenbrillen # Stand: 19.02.2018
+127.0.0.1	qymoo.de # Markenbrillen # Stand: 19.02.2018
 127.0.0.1	ra-schulz-wittstock.de # Damenmode # Stand: 26.07.2017
 127.0.0.1	rabenpfad.de # Schuhe und Bekleidung # Stand: 24.07.2017
 127.0.0.1	rackishop.top # Online-Warenhaus # 15.05.2018
@@ -1984,7 +1984,7 @@
 127.0.0.1	rcbcshop.top # Haushaltsartikel, Bekleidung, Elektronik # 25.10.2017
 127.0.0.1	rcweimarbauhaus.de # The North Face Kleidung # 29.09.2017
 127.0.0.1	ready2shop.de # Zubehör für Katzen # 22.02.2019
-127.0.0.1	regincs.de| diverse Produkte| 04.11.2018
+127.0.0.1	regincs.de # diverse Produkte| 04.11.2018
 127.0.0.1	red-attack-coepenick.de # Schuhe # Stand: 26.07.2017
 127.0.0.1	redaktioneller-service.de # Schuhe # Stand: 08.05.2017
 127.0.0.1	redkom-pr.de # Schuhe # Stand: 11.04.2019
@@ -2013,7 +2013,7 @@
 127.0.0.1	restaurant-eskadron.de # Schuhe # 25.10.2018
 127.0.0.1	restaurant-lerchenberg.de # Schutzausrüstung, Taschen und Bekleidung # 07.09.2018
 127.0.0.1	restaurant-ostseewelle.de # Schuhe für Damen und Herren # Stand: 18.04.2017
-127.0.0.1	return-games.de| Schuhe # 19.03.2019
+127.0.0.1	return-games.de # Schuhe # 19.03.2019
 127.0.0.1	revonsor.de # Schuhe für Damen und Herren # Stand: 06.07.2018
 127.0.0.1	rezeptfrei24.org # Medikamente # Stand: 03.08.2017
 127.0.0.1	rezeptfreikaufen.net # Medikamente # 19.01.2017
@@ -2088,7 +2088,7 @@
 127.0.0.1	schmiedemeister24.de # Bekleidung # Stand: 08.02.2017
 127.0.0.1	schmuckeinkauf24.de # Schuhe # Stand: 17.07.2017
 127.0.0.1	schornsteinfeger-adrians.de # Bekleidung # 08.03.2019
-127.0.0.1	schossgebete-erhoeren.de| Bekleidung # Stand: 04.11.2018
+127.0.0.1	schossgebete-erhoeren.de # Bekleidung # Stand: 04.11.2018
 127.0.0.1	schrecksenwerk.de # Bekleidung # 25.10.2017
 127.0.0.1	schreibmitmueller.de # Schuhe und Bekleidung # Stand: 11.04.2017
 127.0.0.1	schreinerei-raum-zeit.de # Sonnenbrillen # 19.02.2018
@@ -2102,7 +2102,7 @@
 127.0.0.1	scm-autopflege.de # Schuhe und schmuck # 15.03.2019
 127.0.0.1	scoliamall.eu # Diverse Produkte # 22.02.2019
 127.0.0.1	scordalus-pass.at # Bekleidung # 22.08.2018
-127.0.0.1	scperform.de| Schuhe und Bekleidung| Stand: 01.11.2018
+127.0.0.1	scperform.de # Schuhe und Bekleidung| Stand: 01.11.2018
 127.0.0.1	scuhe.promotionpurchase.com # Schuhe # 21.08.2019
 127.0.0.1	seafollybikinikaufen.de # Bikins und Strandmode # Stand: 14.06.2017
 127.0.0.1	seaside-rendezvous.de # Mode # Stand: 03.08.2017
@@ -2112,7 +2112,7 @@
 127.0.0.1	segmentus-schlafsysteme.de # Taschen # Stand: 03.04.2018
 127.0.0.1	seilerholz.de # Schuhe und Taschen # Stand: 19.04.2017
 127.0.0.1	seipel-elearning.de # Schuhe # 31.05.2018
-127.0.0.1	selma-booking.de| Bekleidung # Stand: 24.02.2019
+127.0.0.1	selma-booking.de # Bekleidung # Stand: 24.02.2019
 127.0.0.1	semester-party.de # Schuhe # Stand: 26.07.2017
 127.0.0.1	sem-sarpen.de # Bekleidung und Schuhe # Stand: 24.05.2017
 127.0.0.1	seminararbeit-dresden.de # Bekleidung # 06.10.2017
@@ -2139,15 +2139,15 @@
 127.0.0.1	shortshots.de # Sport-Schuhe # Stand: 28.01.2017
 127.0.0.1	showvsale.com # Bekleidung, Taschen # Stand: 07.09.2018
 127.0.0.1	sib24-allgaeu.de # Hollister Mode # 13.10.2017
-127.0.0.1	sierrasport-berlin.de| Schuhe # 02.11.2018
+127.0.0.1	sierrasport-berlin.de # Schuhe # 02.11.2018
 127.0.0.1	sigridpickl.de # Sport-Schuhe # Stand: 05.10.2018
-127.0.0.1	silke-eilemann.de| Schuhe # 01.11.2018
+127.0.0.1	silke-eilemann.de # Schuhe # 01.11.2018
 127.0.0.1	silver-glass.de # Bekleidung # Stand: 24.05.2017
 127.0.0.1	silvia-osterhorn.de # Taschen & Schuhe # Stand: 19.02.2018
 127.0.0.1	silvias-blumen.de # Bekleidung # Stand: 24.07.2017
 127.0.0.1	simone-hinrichsen.de # Brillen # Stand: 03.03.2017
 127.0.0.1	single-event-fabrik.de # Schuhe # 28.08.2018
-127.0.0.1	sissis-electric-blues.de| Bekleidung # 28.08.2018
+127.0.0.1	sissis-electric-blues.de # Bekleidung # 28.08.2018
 127.0.0.1	si-club-leipzig.de # Schuhe und Mode # Stand: 09.08.2017
 127.0.0.1	skechersonline.de # Schuhe der Marke Sketchers # Stand: 30.06.2017
 127.0.0.1	sketchnews.de # Schuhe und Schmuck # 03.06.2019
@@ -2207,7 +2207,7 @@
 127.0.0.1	stadtbranchenbuch-weissenburg-in-bayern.de # Schuhe und Taschen # Stand: 25.08.2017
 127.0.0.1	staedtlecafe.de # Schuhe # Stand: 24.02.2019
 127.0.0.1	stamatz.de # Fastor Shop Damen- und Herrenbekleidung # 22.08.2018
-127.0.0.1	startrekonline.ch| Damenschuhe # 29.09.2017
+127.0.0.1	startrekonline.ch # Damenschuhe # 29.09.2017
 127.0.0.1	status-vertriebs-gmbh-germany.de # Schuhe # Stand: 15. in 07.2019
 127.0.0.1	steckenpferd-ideenladen.de # Bekleidung # Stand: 17.07.2017
 127.0.0.1	stefanisshoes.top # Schuhe # 08.03.2019
@@ -2233,7 +2233,7 @@
 127.0.0.1	stylightbags.com # Diverse Produkte # 02.01.2019
 127.0.0.1	suchservice-ausland.de # Schuhe, Rücksäcke und Taschen # Stand: 28.11.2017
 127.0.0.1	superdryde.com # Bekleidung # Stand: 11.04.2017
-127.0.0.1	superdryonlineshop.de |Bekleidung # Stand: 11.04.2019
+127.0.0.1	superdryonlineshop.de #Bekleidung # Stand: 11.04.2019
 127.0.0.1	superdryrucksack.de # Damen- und Herrenmode # 26.11.2018
 127.0.0.1	superfoodsundmehr.de # Mode # 08.03.2019
 127.0.0.1	suprafilm.de # Mode für Damen und Herren # 04.10.2017
@@ -2334,14 +2334,14 @@
 127.0.0.1	tourismus-soulac.de # Schuhe und Mode # Stand: 09.08.2017
 127.0.0.1	towandafisch.de # Bekleidung und Schuhe # Stand: 05.06.2017
 127.0.0.1	toyforpet.de # Sportbekleidung # 08.08.2019
-127.0.0.1	tragdeinherz.de| Mode / Bekleidung # Stand: 07.02.2018
+127.0.0.1	tragdeinherz.de # Mode / Bekleidung # Stand: 07.02.2018
 127.0.0.1	tragekarlchen.de # Schuhe # 22.08.2018
 127.0.0.1	travel-bimeh.de # Damenbekleidung # 15.03.2019
 127.0.0.1	travelimo.de # Fotozubehör # 08.03.2019
 127.0.0.1	travelsimien.com # Schuhe und Bekleidung # 04.10.2018
-127.0.0.1	treppen-krebs.de| Mode / Bekleidung # Stand: 02.11.2018
+127.0.0.1	treppen-krebs.de # Mode / Bekleidung # Stand: 02.11.2018
 127.0.0.1	trenea.de # Kleidung, Accessoires und Taschen # Stand: 25.08.2017
-127.0.0.1	trendsetter-ts.de| Schuhe # 29.09.2017
+127.0.0.1	trendsetter-ts.de # Schuhe # 29.09.2017
 127.0.0.1	trikotdeshop.de # Schuhe # Stand: 29.05.2017
 127.0.0.1	trimm-dich-kurs.de # Leandro Schuhe # 03.06.2019
 127.0.0.1	triogoigoi.de # Jacken # 02.01.2019
