@@ -574,7 +574,7 @@
 127.0.0.1	appromote.de # Jacken und Mäntel # Stand: 08.02.2017
 127.0.0.1	aquaculturetec.de # Woolrich, New Face und Moncler-Bekleidung # Stand: 27.02.2017
 127.0.0.1	aquamarin-oase.ch # Schuhe und Taschen # Stand: 09.02.2017
-127.0.0.1	aquaristik-meister.de Schuhe # 20.09.2017
+127.0.0.1	aquaristik-meister.de # Schuhe # 20.09.2017
 127.0.0.1	aqua-tours-siegburg.de # Jacken von Parajumpers # Stand: 19.01.2017
 127.0.0.1	aradura.at # Bekleidung und Schuhe für Damen # Stand: 26.03.2017
 127.0.0.1	armsnarmour.de # Schuhe, Bekleidung, Accessoires # Stand: 24.07.2017
@@ -624,7 +624,7 @@
 127.0.0.1	baumschule-geisel.de # Schuhe # 15.03.2019
 127.0.0.1	bbotool.de # Taschen und Rucksäcke # Stand: 30.06.2017
 127.0.0.1	bea-motzner.de # CheapStore Bekleidung # 26.02.2019
-127.0.0.1	beates-grillstube.de Schuhe # Stand: 11.11.2018
+127.0.0.1	beates-grillstube.de # Schuhe # Stand: 11.11.2018
 127.0.0.1	beherzt-leben.de  # Stand: 02.11.2018
 127.0.0.1	bei-euch.de # Bekleidung # Stand: 11.04.2019
 127.0.0.1	beliebtschuh.com # Schuhe # 03.06.2019
@@ -637,7 +637,7 @@
 127.0.0.1	bermudatourism.de # Hogan-Schuhe # Stand: 18.04.2017
 127.0.0.1	bernis-partybeleuchtung.de # Timberland-Schuhe # Stand: 03.08.2017
 127.0.0.1	berufsunfaehigkeitsversicherung24.net # diverse Produkte # Stand: 11.04.2019
-127.0.0.1	betreuung-senioren-helpinghands.de Mode # Stand: 11.11.2018
+127.0.0.1	betreuung-senioren-helpinghands.de # Mode # Stand: 11.11.2018
 127.0.0.1	bextown-traffic.de # Damen- und Herrenmode # 22.02.2019
 127.0.0.1	bhb-schwaikheim.de # Bekleidung # 02.11.2018
 127.0.0.1	bigbagharbeck.de # Schuhe # Stand: 11.11.2018
@@ -1344,7 +1344,7 @@
 127.0.0.1	ig-kraftwerk-mitte.de # Bekleidung # 28.08.2018
 127.0.0.1	igb-bauplanung.de # Damen- und Herrenschuhe # Stand: 26.07.2017
 127.0.0.1	igip-dach.de # Schuhe, Schmuck, Mode # Stand: 02.05.2017
-127.0.0.1	ih-terradream # Schuhe # Stand: 03.03.2017
+#127.0.0.1	ih-terradream # Schuhe # Stand: 03.03.2017
 127.0.0.1	ikf-stoll.de # ecco Schuhe # Stand: 03.08.2017
 127.0.0.1	ikra-gruppe.de # Schuhe # Stand: 03.08.2017
 127.0.0.1	ilhamzayyan.com # Sportbekleidung # 15.03.2019
@@ -1588,7 +1588,7 @@
 127.0.0.1	lictor-band.de # Schuhe # Stand: 15.05.2017
 127.0.0.1	life-8-berlin.de # Brillen # Stand: 02.05.2017
 127.0.0.1	life-job.ch  # Schmuck # Stand: 02.11.2018
-127.0.0.1	lightminds-shop. de # Schuhe # Stand: 19.06.2017
+127.0.0.1	lightminds-shop.de # Schuhe # Stand: 19.06.2017
 127.0.0.1	ligulem.ch # Michael Kors-Kollektion # Stand: 28.11.2017
 127.0.0.1	liknips.de # Schuhe # Stand: 08.02.2017
 127.0.0.1	lippischerkuenstlerbund.de # Textilien # 27.09.2017
